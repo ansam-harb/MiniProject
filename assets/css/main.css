@@ -1,7 +1,12 @@
 .header{
     background-color: #FFF8F3;
     padding: 16px 0;
-    box-shadow: 0 4px 12px #D3C3C04D;
+    box-shadow: 0 1px 5px #D3C3C04D;
+    position: fixed;
+     top: 0;
+     left: 0;
+     width: 100%;
+     z-index: 1;
 
 }
 .logo  p{
@@ -25,6 +30,7 @@
     font-family:Plus Jakarta Sans ;
     font-weight:600 ;
     font-size: 14px;
+    transition: background 2s;
 }
 .list ul .Home{
     color: #845326;
@@ -45,6 +51,10 @@
 .menu{
 display: none;
 }
+.buttons{
+    display: flex;
+    align-items: center;
+}
 .button:hover{
    background-color:#845326;
     
@@ -57,7 +67,7 @@ display: none;
 /* start Resposive NavBar */
 @media screen and (min-width:320px) and (max-width:768px) {
   .header .list{
-    display: none;
+    display: none ;
   }
    .header .container{
     width:calc(100% - 32px);
@@ -78,10 +88,7 @@ display: none;
     height: 28px;
 
 }
-.Buttons{
-    display: flex;
-    align-items: center;
-}
+
 
 .menu{
    background-color: #FFF8F3;
@@ -91,6 +98,581 @@ display: none;
     cursor: pointer;
     display: block;
 }
+}
+/* End responsive NavBar */
+
+
+/* Start favorits section*/
+.favorites{
+    background-color: #F6ECE2;
+    padding: 112px 0;
+}
+
+.drinks{
+padding-top: 64px;
+    display: flex;
+    gap: 32px;
+}
+.spanish{
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    position: relative;
+     transition: transform .5s;
+}
+.spanish h3{
+color:#0E0402;
+font-family: Playfair Display;
+font-weight: 600;
+font-size: 20px;
+padding-left: 24px;
+padding-right: 24px;
+padding-bottom: 8px;
+padding-top: 24px;
+    
+}
+.cappuccino h3{
+color:#0E0402;
+font-family: Playfair Display;
+font-weight: 600;
+font-size: 20px;
+padding-left: 24px;
+padding-right: 24px;
+padding-bottom: 8px;
+padding-top: 24px;
+    
+}
+.caramel h3{
+color:#0E0402;
+font-family: Playfair Display;
+font-weight: 600;
+font-size: 20px;
+padding-left: 24px;
+padding-right: 24px;
+padding-bottom: 8px;
+padding-top: 24px;
 
 }
-/* End pesponsive NavBar */
+.cappuccino p{
+    color:#4F4442;
+     font-size:14px ;
+    font-weight:400 ;
+    font-family:Plus Jakarta Sans ;
+    padding: 0 24px;
+
+}
+.caramel p{
+    color:#4F4442;
+     font-size:14px ;
+    font-weight:400 ;
+    font-family:Plus Jakarta Sans ;
+    padding: 0 24px;
+}
+.spanish p{
+        color:#4F4442;
+     font-size:14px ;
+    font-weight:400 ;
+    font-family:Plus Jakarta Sans ;
+    padding: 0 24px;
+}
+.cappuccino .forline .roast{
+color: #4F4442;
+ font-size:12px ;
+ font-weight:600 ;
+font-family:Plus Jakarta Sans ;
+}
+.cappuccino .forline .meduim{
+    color:#845326;
+     font-size:12px ;
+ font-weight:600 ;
+font-family:Plus Jakarta Sans ;
+}
+.caramel .forline .roast{
+color: #4F4442;
+ font-size:12px ;
+ font-weight:600 ;
+font-family:Plus Jakarta Sans ;
+}
+.caramel .forline .meduim{
+    color:#845326;
+     font-size:12px ;
+ font-weight:600 ;
+font-family:Plus Jakarta Sans ;
+}
+.spanish .forline .roast{
+color: #4F4442;
+ font-size:12px ;
+ font-weight:600 ;
+font-family:Plus Jakarta Sans ;
+}
+.spanish .forline .meduim{
+    color:#845326;
+     font-size:12px ;
+ font-weight:600 ;
+font-family:Plus Jakarta Sans ;
+}
+.cappuccino .forline{
+ border-top: 1px solid #D3C3C066;
+ margin-top: 16px;
+  padding-top: 12px;
+  margin-left: 24px;
+  margin-right: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+.cappuccino .line{
+    margin-left: 24px;
+    width: calc(100% - 48px);
+    height: 4px;
+    background-color: #F6ECE2;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    margin-top: 10px;
+   
+}
+
+.cappuccino .line .line-bar{
+    position: absolute;
+    height: 100%;
+    width: 75%;
+    background-color: #845326;
+    border-radius: 12px;
+    
+}
+.caramel .forline{
+ border-top: 1px solid #D3C3C066;
+ margin-top: 16px;
+  padding-top: 12px;
+  margin-left: 24px;
+  margin-right: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+.caramel .line{
+    margin-left: 24px;
+    width: calc(100% - 48px);
+    height: 4px;
+    background-color: #F6ECE2;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    margin-top: 10px;
+   
+}
+
+.caramel .line .line-bar{
+    position: absolute;
+    height: 100%;
+    width: 75%;
+    background-color: #845326;
+    border-radius: 12px;
+    
+}
+.spanish .forline{
+ border-top: 1px solid #D3C3C066;
+ margin-top: 16px;
+  padding-top: 12px;
+  margin-left: 24px;
+  margin-right: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+.spanish .line{
+    margin-left: 24px;
+    width: calc(100% - 48px);
+    height: 4px;
+    background-color: #F6ECE2;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    margin-top: 10px;
+   
+}
+
+.spanish .line .line-bar{
+    position: absolute;
+    height: 100%;
+    width: 75%;
+    background-color: #845326;
+    border-radius: 12px;
+    
+}
+.caramel{
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    position: relative;
+     transition: transform .5s;
+
+}
+.cappuccino{
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    position: relative;
+    transition: transform .5s;
+    
+}
+.drinks .img{
+ border-top-right-radius: 8px;
+ border-top-left-radius: 8px;
+ width: 100%;
+ display: block;   
+  height: 256px; 
+      
+  
+}
+.favorites .intro{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.intro .p{
+    color: #845326;
+    font-size:12px ;
+    font-weight:600 ;
+    font-family:Plus Jakarta Sans ;
+}
+.intro .res{
+    display: none;
+}
+.intro h2{
+color: #0E0402;
+font-family: Playfair Display;
+font-weight: 600;
+font-size: 40px;
+padding-top: 8px;
+}
+.intro .hand{
+color:#4F4442;
+ font-size:16px ;
+font-weight:400 ;
+font-family:Plus Jakarta Sans ;
+padding-top: 16px;
+
+}
+.intro .craft{
+    display: none;
+}
+.order {
+color: #0E0402;
+background-color: #F0E7DD;
+border: none;
+width: calc(100% - 48px);
+margin-top: 16px;
+margin-bottom: 24px;
+padding: 10px 16px;
+margin-left: 24px;
+margin-right: 24px;
+border-radius: 4px;
+font-size:14px ;
+font-weight:600 ;
+font-family:Plus Jakarta Sans ;
+display: flex;
+gap:5px ;
+justify-content: center;
+cursor: pointer;
+transition: transform .5s;
+}
+.order:hover{
+    transform: scale(.95);
+}
+.cappuccino::before{
+    content: "Signature";
+    background-color: #FFF8F3;
+    box-shadow: 0 0 0 1px #D3C3C04D;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:600 ;
+    color: #845326;
+    position: absolute;
+    top: 16px;
+    left: 16px;
+}
+.cappuccino::after{
+    content: "$4.50";
+    background-color: #2B1B17;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:600 ;
+    color: #FFF8F3;
+    position: absolute;
+    top:212px;
+    right: 16px;
+
+}
+.spanish::before{
+    content: "Barista Choice";
+    background-color: #FFF8F3;
+    box-shadow: 0 0 0 1px #D3C3C04D;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:600 ;
+    color: #845326;
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    
+}
+.spanish::after{
+    content: "$5.00";
+    background-color: #2B1B17;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:600 ;
+    color: #FFF8F3;
+    position: absolute;
+    top:212px;
+    right: 16px;
+
+}
+.caramel::before{
+    content: "Best Seller";
+    background-color: #FFF8F3;
+    box-shadow: 0 0 0 1px #D3C3C04D;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:600 ;
+    color: #845326;
+    position: absolute;
+    top: 16px;
+    left: 16px;
+}
+.caramel::after{
+    content: "$5.50";
+    background-color: #2B1B17;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:600 ;
+    color: #FFF8F3;
+    position: absolute;
+    top:212px;
+    right: 16px;
+
+}
+.cappuccino:hover{
+    transform: scale(1.05);
+}
+.caramel:hover{
+    transform: scale(1.05);
+}
+.spanish:hover{
+  transform: scale(1.05);
+
+}
+
+/*End favorites section*/
+/*Responsive favorites section*/
+@media screen and (min-width:320px) and (max-width:768px){
+
+    .favorites .container {
+  width:calc(100% - 32px);
+}
+.favorites{
+     padding-top: 100px;
+  
+}
+.drinks{
+  
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.drinks .img{
+width: 100%;
+}
+
+.intro .p{
+    display: none;
+}
+.intro .res{
+    display: block;
+    color: #845326;
+    font-size:12px ;
+    font-weight:600 ;
+    font-family:Plus Jakarta Sans ;
+}
+.intro h2{
+    font-size: 28px;
+    padding-top: 2px;
+}
+.intro .hand{
+    display: none;
+}
+.intro .craft{
+color:#4F4442;
+ font-size:14px ;
+font-weight:400 ;
+font-family:Plus Jakarta Sans ;
+display: block;
+}
+.favorites .intro{
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+}
+.drinks .img{
+ padding: 13px;
+ display: block;
+  width: 100% ;  
+  height: 330px; 
+
+}
+.cappuccino:hover{
+     transform: none;
+}
+.caramel:hover{
+     transform: none;
+}
+.spanish:hover{
+   transform: none;
+}
+.cappuccino::before{
+    display: none;
+}
+.cappuccino::after{
+    content: "$4.50";
+    background-color:  #FFF8F3E6;
+    box-shadow: 0 0 0 1px #D3C3C04D;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-family:Playfair Display ;
+    font-size:14px ;
+    font-weight:600 ;
+    color: #0E0402;
+    position: absolute;
+    top: 23px;
+    right: 23px;
+}
+.cappuccino::after{
+    content: "Hot";
+    background-color: #F6ECE2;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:500 ;
+    color: #845326;
+    position: absolute;
+    top:335px;
+    right: 13px;
+
+}
+.cappuccino h3{
+padding-top: 0px;
+    
+}
+.cappuccino .forline{
+display: none;
+}
+.cappuccino .line{
+display: none;
+}
+.order {
+background-color: #2B1B17;
+color: #FFF8F3;
+width: calc(100% - 26px);
+margin-bottom: 15px;
+margin-left: 13px;
+margin-right: 13px;
+font-size:12px ;
+}
+.caramel::before{
+    display: none;
+}
+.caramel::after{
+    content: "$5.00";
+    background-color:  #FFF8F3E6;
+    box-shadow: 0 0 0 1px #D3C3C04D;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-family:Playfair Display ;
+    font-size:14px ;
+    font-weight:600 ;
+    color: #0E0402;
+    position: absolute;
+    top: 23px;
+    right: 23px;
+}
+.caramel::after{
+    content: "Sweet";
+    background-color: #F6ECE2;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:500 ;
+    color: #845326;
+    position: absolute;
+    top:335px;
+    right: 13px;
+
+}
+.caramel h3{
+padding-top: 0px;
+    
+}
+.caramel .forline{
+display: none;
+}
+.caramel .line{
+display: none;
+}
+.spanish::before{
+    display: none;
+}
+.spanish::after{
+    content: "$5.50";
+    background-color:  #FFF8F3E6;
+    box-shadow: 0 0 0 1px #D3C3C04D;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-family:Playfair Display ;
+    font-size:14px ;
+    font-weight:600 ;
+    color: #0E0402;
+    position: absolute;
+    top: 23px;
+    right: 23px;
+}
+.spanish ::after{
+    content: "Iced";
+    background-color: #F6ECE2;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:500 ;
+    color: #845326;
+    position: absolute;
+    top:335px;
+    right: 13px;
+
+}
+.spanish h3{
+padding-top: 0px;
+    
+}
+.spanish .forline{
+display: none;
+}
+.spanish .line{
+display: none;
+}
+.order img{
+    display: none;
+}
+}
+/*End  responsive favorites section */
