@@ -481,14 +481,14 @@ transition: transform .5s;
   width:calc(100% - 32px);
 }
 .favorites{
-     padding-top: 100px;
+      padding-top: 100px;
   
 }
 .drinks{
-  
     display: flex;
     flex-direction: column;
     gap: 16px;
+    padding-top: 20px;
 }
 .drinks .img{
 width: 100%;
@@ -542,7 +542,49 @@ display: block;
 .cappuccino::before{
     display: none;
 }
-.cappuccino::after{
+.caramel h3{
+padding-top: 0px;
+    
+}
+.caramel .forline{
+display: none;
+}
+.caramel .line{
+display: none;
+}
+.spanish::before{
+    display: none;
+}
+.spanish ::after{
+    content: "$5.50";
+    background-color:  #FFF8F3E6;
+    box-shadow: 0 0 0 1px #D3C3C04D;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-family:Playfair Display ;
+    font-size:14px ;
+    font-weight:600 ;
+    color: #0E0402;
+    position: absolute;
+    top: 23px;
+    right: 23px;
+}
+
+.spanish::after{
+    content: "Iced";
+    background-color: #F6ECE2;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:500 ;
+    color: #845326;
+    position: absolute;
+    top:335px;
+    right: 13px;
+
+}
+.cappuccino ::after{
     content: "$4.50";
     background-color:  #FFF8F3E6;
     box-shadow: 0 0 0 1px #D3C3C04D;
@@ -592,7 +634,7 @@ font-size:12px ;
 .caramel::before{
     display: none;
 }
-.caramel::after{
+.caramel ::after{
     content: "$5.00";
     background-color:  #FFF8F3E6;
     box-shadow: 0 0 0 1px #D3C3C04D;
@@ -606,49 +648,9 @@ font-size:12px ;
     top: 23px;
     right: 23px;
 }
+
 .caramel::after{
     content: "Sweet";
-    background-color: #F6ECE2;
-    padding: 2px 8px;
-    border-radius: 2px;
-    font-family:Plus Jakarta Sans ;
-    font-size:12px ;
-    font-weight:500 ;
-    color: #845326;
-    position: absolute;
-    top:335px;
-    right: 13px;
-
-}
-.caramel h3{
-padding-top: 0px;
-    
-}
-.caramel .forline{
-display: none;
-}
-.caramel .line{
-display: none;
-}
-.spanish::before{
-    display: none;
-}
-.spanish::after{
-    content: "$5.50";
-    background-color:  #FFF8F3E6;
-    box-shadow: 0 0 0 1px #D3C3C04D;
-    padding: 2px 10px;
-    border-radius: 12px;
-    font-family:Playfair Display ;
-    font-size:14px ;
-    font-weight:600 ;
-    color: #0E0402;
-    position: absolute;
-    top: 23px;
-    right: 23px;
-}
-.spanish ::after{
-    content: "Iced";
     background-color: #F6ECE2;
     padding: 2px 8px;
     border-radius: 2px;
