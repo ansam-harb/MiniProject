@@ -482,6 +482,7 @@ transition: transform .5s;
 }
 .favorites{
       padding-top: 100px;
+      padding-bottom: 32px;
   
 }
 .drinks{
@@ -681,3 +682,233 @@ font-size:12px ;
 }
 }
 /*End  responsive favorites section */
+/* start more section */
+.more{
+    background-color: #FFF8F3;
+   padding-bottom: 112px;
+}
+.more .row{
+      align-items: flex-start;
+
+}
+.left-more{
+       position: relative;
+       margin-top: 160.22px;
+        transition: transform .5s; 
+  
+}
+ .left-more:hover{
+    transform: scale(1.05);
+ }
+.left-more .img{
+    background-color:#FFFFFF ;
+   padding: 8px;
+   border-radius: 16px;
+   border: 1px solid #D3C3C066;
+   object-fit: cover;
+}
+.left-more .date{
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    background-color: #2B1B17;
+    border-radius: 8px;
+    top: 410px;
+    left: 397px;
+    right: -20px;
+    bottom: -24px;
+    padding: 16px 24px;
+    border: 1px solid #8453264D;
+
+}
+.left-more .date .p{
+color: #CCB09B;
+font-family: Playfair Display;
+font-size: 28px;
+font-weight:600 ;
+}
+.left-more .date .craft{
+ display: block;
+color:#D3C3C0;
+font-family: Plus Jakarta Sans;
+font-size: 12px;
+font-weight:600 ;
+}
+.right-more{
+ width: calc(100% - 640px);
+ margin-top: 112px;
+}
+.right-more .res{
+    display: none;
+}
+.our{
+    background-color: #F6ECE2;
+    padding: 6px 14px;
+    display:  inline-flex;
+    color: #845326;
+    font-family:Plus Jakarta Sans ;
+    font-size: 12 px;
+    font-weight: 600;
+    border-radius: 12px;
+    border: 1px solid #D3C3C080;
+    width: fit-content;
+}
+ .right-more h2{
+    color: #0E0402;
+    font-family: Playfair Display;
+    font-size:40px ;
+    font-weight:600 ;
+    padding-top: 24px;
+ }
+ .right-more .at{
+    color:#4F4442 ;
+    font-family: Plus Jakarta Sans;
+    font-size:16px;
+    font-weight:400 ;
+    padding-top:24px ;
+    padding-right: 4.06px;
+ }
+ .right-more .list .icon{
+background-color: #F6ECE2;
+padding: 12px;
+border: 1px solid #D3C3C04D;
+border-radius: 4px;
+   width: 40px; 
+   height: 40px;
+ }
+ .right-more .lists{
+display: flex;
+flex-direction: column;
+padding-top: 24px;
+ }
+ .right-more .list{
+    display: flex;
+    flex-direction: row;
+     gap: 16px; 
+     padding-top: 8px;
+
+ }
+ .list .list-text h3{
+  color: #0E0402;
+  font-family:Plus Jakarta Sans ;
+  font-size: 14px;
+  font-weight: 600;
+ }
+ .list .list-text p{
+    color: #4F4442;
+    font-family:Plus Jakarta Sans ;
+  font-size: 14px;
+  font-weight: 400;
+  padding-bottom: 16px;
+
+ }
+ .right-more .discover{
+    background-color: #2B1B17;
+    color: #FFF8F3;
+    border-radius:4px ;
+    font-family: Plus Jakarta Sans;
+    font-size:14px ;
+    font-weight: 600;
+    padding:12px 28px ;
+    border: none;
+    margin-top: 40px;
+    display: flex;
+    gap:8px ;
+    justify-content: center;
+    cursor: pointer;
+  transition: transform .5s;
+ }
+
+.discover:hover{
+    transform: scale(.95);
+    background-color: #3b221c;
+}
+/* End more section */
+/* start responsive more section */
+@media screen and (min-width:320px) and (max-width:768px){
+.more .container{
+      width:calc(100% - 32px);
+}
+.more{
+   padding: 32px 0;
+}
+.left-more{
+       margin-top: 0px;
+}
+.left-more .img{
+    background-color:#FFF8F3;
+    border: none;
+   border-radius: 16px;
+   object-fit: cover;
+   display: block;
+    width: 100%;      
+    height: auto;  
+
+}
+.left-more .date{
+display: none;
+}
+.left-more::before{
+    content: "Est. 2018";
+    background-color: #2B1B17E6;
+   padding: 4px 10px;
+   border-radius: 12px;
+      font-family:Plus Jakarta Sans ;
+    font-size:12px ;
+    font-weight:600 ;
+    color: #FFF8F3;
+     position: absolute;
+    top: 16px;
+    left: 16px;
+}
+.right-more{
+ width: 100%;
+ margin-top: 20px;
+}
+.right-more .our{
+    display: none;
+}
+.right-more .res{
+    display: block;
+  color: #845326;
+   font-family:Plus Jakarta Sans ;
+   font-size:12px ;
+  font-weight:600 ;
+}
+ .right-more h2{
+    font-size:28px ;
+    padding-top:0px;
+ }
+  .right-more .at{
+    font-size:14px;
+    padding-top:10px ;
+    padding-bottom: 20px;  
+ }
+ .right-more .list .icon{
+    align-items: center;
+padding: 10.35px  9.67px;
+border: 1px solid #D3C3C04D;
+   width: 36px; 
+   height: 36px;
+ }
+ .right-more .discover{
+      background-color: #F6ECE2;
+      border: 1px solid #D3C3C080;
+    color: #0E0402;
+    border-radius:4px ;
+    padding:12px 20px ;
+    margin-top: 10px;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+
+ }
+ .right-more .discover .victor{
+    display: none;
+ }
+  .list .list-text p{
+  padding-bottom: 14px;
+
+ }
+ /*End responsive more section */
+}
