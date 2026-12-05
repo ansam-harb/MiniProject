@@ -910,5 +910,151 @@ border: 1px solid #D3C3C04D;
   padding-bottom: 14px;
 
  }
- /*End responsive more section */
 }
+ /*End responsive more section */
+ /* start good section */
+ .good{
+    background-color:#FFF8F3 ;
+    padding: 80px 0;
+    display: flex;
+    align-items: center;
+ }
+ .good .inner{
+     background-color: #2B1B17;
+     border: 1px solid #84532633;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 16px;
+    padding: 64px 207px;
+    width: 100%;
+      transition: transform .5s;
+ }
+ .inner:hover{
+    transform: scale(1.02);
+ }
+ .welcom{
+    margin-bottom: 24px;
+      background-color: #FFF8F31A;
+      border: 1px solid #8453264D;
+    padding: 6px 16px;
+    display:  inline-flex;
+    color: #FFDCC2;
+    font-family:Plus Jakarta Sans ;
+    font-size: 12 px;
+    font-weight: 600;
+    border-radius: 12px;
+    width: fit-content;
+    gap:8px
+   
+ }
+ .inner h2{
+    color: #FFF8F3;
+    font-family:Playfair Display ;
+    font-size:64px ;
+    font-weight: 600;
+    text-align: center;
+    padding-top: 1px;
+     margin-bottom: 24px;
+ }
+.inner .club{
+       color: #D3C3C0;
+    font-family:Plus Jakarta Sans;
+    font-size:18px ;
+    font-weight: 400;
+     text-align: center;
+     padding: 0 96px;
+      margin-bottom: 24px;
+   
+}
+.buttons{
+    display: flex;
+    gap: 16px;
+}
+.buttons .code{
+   background-color: #FFF8F30D;
+   border: 1px dashed #845326;
+    color: #FFDCC2;
+    font-family: Plus Jakarta Sans;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    gap:8px;
+    padding: 12px 24px;
+    border-radius: 4px;
+        cursor: pointer;
+  transition: transform .5s;
+}
+.buttons .get{
+    background-color:#845326 ;
+    padding: 12px 32px;
+    border: none;
+    color: #FFF8F3;
+    font-family: Plus Jakarta Sans;
+    font-size: 14px;
+    font-weight: 600;
+      border-radius: 4px;
+          cursor: pointer;
+  transition: transform .5s;
+}
+.get:hover{
+    transform: scale(.95);
+    background-color: #864b0f;
+}
+.code:hover{
+     transform: scale(.95);
+    background-color: #5c27060d;
+}
+/*End good section */
+/* start responsive good section */
+@media screen and (min-width:320px) and (max-width:768px){
+.good .container{
+      width:calc(100% - 32px);
+}
+ .good{
+    padding: 24px 0;
+ }
+  .good .inner{
+    padding:20px;
+ }
+  .welcom{
+    background-color: #FFF8F31A;
+    border: 1px solid #FFF8F326;
+    margin-bottom: 12px;
+    padding: 4px 12px;
+ }
+ .welcom .img{
+    display: none;
+ }
+  .inner h2{
+    font-size:28px ;
+    padding: 0 38.38px;
+     margin-bottom: 4px;
+ }
+ .inner .club{
+    font-size:14px ;
+    padding: 0 3.3px;
+    margin-bottom: 16px;
+   
+}
+.buttons{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 16px;
+}
+.buttons .code{
+    background-color: #FFFFFF1A;
+    border: 1px dashed #FFDCC266;
+    font-size: 12px;
+    padding: 8px 14px;
+}
+.buttons .code .icon{
+    display: none;
+}
+.buttons .get{
+    padding: 12px 24px;
+    width: 100%;
+}
+}
+/* End responsive good section */
