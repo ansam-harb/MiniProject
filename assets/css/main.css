@@ -976,6 +976,7 @@ border: 1px solid #D3C3C04D;
    border: 1px dashed #845326;
     color: #FFDCC2;
     font-family: Plus Jakarta Sans;
+     white-space: nowrap;  
     font-size: 14px;
     font-weight: 600;
     display: flex;
