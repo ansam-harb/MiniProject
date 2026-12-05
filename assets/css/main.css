@@ -967,11 +967,11 @@ border: 1px solid #D3C3C04D;
       margin-bottom: 24px;
    
 }
-.buttons{
+.buttonss{
     display: flex;
     gap: 16px;
 }
-.buttons .code{
+.buttonss .code{
    background-color: #FFF8F30D;
    border: 1px dashed #845326;
     color: #FFDCC2;
@@ -985,7 +985,7 @@ border: 1px solid #D3C3C04D;
         cursor: pointer;
   transition: transform .5s;
 }
-.buttons .get{
+.buttonss .get{
     background-color:#845326 ;
     padding: 12px 32px;
     border: none;
@@ -1037,24 +1037,28 @@ border: 1px solid #D3C3C04D;
     margin-bottom: 16px;
    
 }
-.buttons{
+.buttonss{
     display: flex;
     flex-direction: column;
-    width: 100%;
     gap: 16px;
+    width: 100%;
+        align-items: center;
+
 }
-.buttons .code{
+.buttonss .code{
     background-color: #FFFFFF1A;
     border: 1px dashed #FFDCC266;
     font-size: 12px;
     padding: 8px 14px;
+    width: fit-content;
 }
-.buttons .code .icon{
+.buttonss .code .icon{
     display: none;
 }
-.buttons .get{
+.buttonss .get{
     padding: 12px 24px;
-    width: 100%;
+        width: 100%;
+
 }
 }
 /* End responsive good section */
