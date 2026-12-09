@@ -100,8 +100,6 @@ display: none;
 }
 }
 /* End responsive NavBar */
-
-
 /* Start favorits section*/
 .favorites{
     background-color: #F6ECE2;
@@ -118,6 +116,8 @@ padding-top: 64px;
     border-radius: 8px;
     position: relative;
      transition: transform .5s;
+     animation: move .8s ease-in-out both;
+     animation-delay: .4s;
 }
 .spanish h3{
 color:#0E0402;
@@ -302,6 +302,8 @@ font-family:Plus Jakarta Sans ;
     border-radius: 8px;
     position: relative;
      transition: transform .5s;
+          animation: move .8s ease-in-out both;
+     animation-delay: .2s;
 
 }
 .cappuccino{
@@ -309,6 +311,8 @@ font-family:Plus Jakarta Sans ;
     border-radius: 8px;
     position: relative;
     transition: transform .5s;
+         animation: move .8s ease-in-out both;
+     animation-delay: 0s;
     
 }
 .drinks .img{
@@ -706,6 +710,7 @@ font-size:12px ;
    border-radius: 16px;
    border: 1px solid #D3C3C066;
    object-fit: cover;
+       animation: more .5s ease-in-out both;
 }
 .left-more .date{
     align-items: center;
@@ -737,6 +742,8 @@ font-weight:600 ;
 .right-more{
  width: calc(100% - 640px);
  margin-top: 112px;
+  animation: moretext .5s ease-in-out both;
+ 
 }
 .right-more .res{
     display: none;
@@ -929,6 +936,8 @@ border: 1px solid #D3C3C04D;
     padding: 64px 207px;
     width: 100%;
       transition: transform .5s;
+       animation: good .8s ease-in-out both;
+
  }
  .inner:hover{
     transform: scale(1.02);
@@ -1075,7 +1084,10 @@ border: 1px solid #D3C3C04D;
     padding-bottom: 48px;
 
 }
-
+.upper .first{
+     animation: footer .8s ease-in-out both;
+     animation-delay: 0s;
+}
 .upper .first .log{
     color: #FFF8F3;
     font-family: Playfair Display;
@@ -1118,6 +1130,10 @@ border: 1px solid #D3C3C04D;
 .social .pin:hover{
      background-color:#8f6d510d ;
 }
+.upper .second{
+    animation: footer .8s ease-in-out both;
+     animation-delay: .2s;
+}
 .upper .second .quick{
      color:#FFF8F3 ;
     font-family: Plus Jakarta Sans;
@@ -1133,6 +1149,10 @@ border: 1px solid #D3C3C04D;
     font-weight: 400;
     padding-bottom: 2.5px;
     margin-bottom: 8px;
+}
+.upper .third{
+      animation: footer .8s ease-in-out both;
+     animation-delay: .4s;
 }
 .upper .third .open{
       color:#FFF8F3 ;
@@ -1178,6 +1198,10 @@ border: 1px solid #D3C3C04D;
     font-family: Plus Jakarta Sans;
     font-size: 12px;
     font-weight: 600; 
+}
+.upper .fourth{
+         animation: footer .8s ease-in-out both;
+     animation-delay: .6s;
 }
 .fourth .coffee{
      color:#FFF8F3 ;
@@ -1343,3 +1367,55 @@ display: none;
 }
 }
 /*end footer responsive */
+/*animation for project */
+@keyframes move {
+    from{
+        opacity: 0;
+      transform: translateY(0px);
+    }
+    to{
+        opacity: 1;
+     transform: translateY(40px);
+    }
+}
+@keyframes more {
+    from{
+           opacity: 0;
+     transform: translateY(40px);
+    }
+    to{
+      opacity: 1;
+      transform: translateY(0px);
+    }
+    
+}
+@keyframes moretext {
+        from{
+           opacity: 0;
+     transform: translateY(40px);
+    }
+    to{
+      opacity: 1;
+      transform: translateY(0px);
+    }
+}
+@keyframes good {
+     from{
+       opacity: 0;
+     transform: translateX(50px);
+    }
+    to{
+      opacity: 1;
+      transform: translateX(0px);
+    } 
+}
+@keyframes footer {
+     from{
+       opacity: 0;
+     transform: translateY(0px);
+    }
+    to{
+      opacity: 1;
+      transform: translateY(20px);
+    }  
+}
